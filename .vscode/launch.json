@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/dmitriy/Development/CPP/git3/Test4",
+      "program": "/Users/dmitriy/Development/CPP/git3/Test4/build/Debug/outDebug"
+    }
+  ]
+}
